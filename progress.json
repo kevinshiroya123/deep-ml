@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T21:58:47.502Z",
+  "generated_at": "2026-12-03T22:06:55.190Z",
   "items": {
     "problem:151": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-03T21:58:42.211Z",
       "language": "python",
       "lines": 25
+    },
+    "problem:914": {
+      "kind": "problem",
+      "id": "914",
+      "title": "Numerically Stable Cross-Entropy",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/914",
+      "path": "problems/0914-numerically-stable-cross-entropy",
+      "first_solved_at": "2026-12-03T22:06:54.446Z",
+      "last_pushed_at": "2026-12-03T22:06:54.446Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
