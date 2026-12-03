@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 2 problems · 0 labs · 0 math · 0 intuition
+**3** solved · 2 problems · 0 labs · 0 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -14,6 +14,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-03 | [solution](problems/0151-dropout-layer) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-03 | [solution](problems/0914-numerically-stable-cross-entropy) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-03 | [solution](intuition/never-100-sure-never-be-100-sure) |
 
 ---
 

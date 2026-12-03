@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T22:06:55.190Z",
+  "generated_at": "2026-12-03T22:06:59.700Z",
   "items": {
     "problem:151": {
       "kind": "problem",
@@ -26,6 +26,19 @@
       "last_pushed_at": "2026-12-03T22:06:54.446Z",
       "language": "python",
       "lines": 20
+    },
+    "intuition:never-100-sure": {
+      "kind": "intuition",
+      "id": "never-100-sure",
+      "title": "Never be 100% sure",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/never-100-sure",
+      "path": "intuition/never-100-sure-never-be-100-sure",
+      "first_solved_at": "2026-12-03T22:06:59.081Z",
+      "last_pushed_at": "2026-12-03T22:06:59.081Z",
+      "language": "python",
+      "lines": 4
     }
   }
 }
