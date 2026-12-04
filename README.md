@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 2 problems · 0 labs · 0 math · 2 intuition
+**5** solved · 3 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-03 | [solution](problems/0151-dropout-layer) |
+| [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-12-04 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-03 | [solution](problems/0914-numerically-stable-cross-entropy) |
 
 ## Intuition
