@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**3** solved · 2 problems · 0 labs · 0 math · 1 intuition
+**4** solved · 2 problems · 0 labs · 0 math · 2 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-03 | [solution](intuition/never-100-sure-never-be-100-sure) |
+| [Same step, smaller batches](https://www.deep-ml.com/intuition/same-step-smaller-batches) | easy | 2026-12-04 | [solution](intuition/same-step-smaller-batches-same-step-smaller-batches) |
 
 ---
 
