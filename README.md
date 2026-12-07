@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**17** solved · 7 problems · 1 labs · 0 math · 9 intuition
+**18** solved · 8 problems · 1 labs · 0 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -13,6 +13,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Implement a Simple Residual Block with Shortcut Connection](https://www.deep-ml.com/problems/113) | easy | 2026-12-07 | [solution](problems/0113-implement-a-simple-residual-block-with-shortcut-connection) |
+| [Apply a 2D Convolution](https://www.deep-ml.com/problems/1233) | medium | 2026-12-07 | [solution](problems/1233-apply-a-2d-convolution) |
 | [Dropout Layer](https://www.deep-ml.com/problems/151) | medium | 2026-12-03 | [solution](problems/0151-dropout-layer) |
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-12-04 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Implement a ResNet Basic Block](https://www.deep-ml.com/problems/917) | medium | 2026-12-07 | [solution](problems/0917-implement-a-resnet-basic-block) |
