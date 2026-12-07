@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 8 problems · 1 labs · 0 math · 9 intuition
+**19** solved · 9 problems · 1 labs · 0 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-04 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-03 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-07 | [solution](problems/0041-simple-convolutional-2d-layer) |
+| [Sobel Edge Detection](https://www.deep-ml.com/problems/241) | medium | 2026-12-07 | [solution](problems/0241-sobel-edge-detection) |
 
 ## Labs
 
