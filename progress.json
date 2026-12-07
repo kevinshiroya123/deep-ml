@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:46:53.252Z",
+  "generated_at": "2026-12-07T21:01:20.091Z",
   "items": {
     "problem:151": {
       "kind": "problem",
@@ -167,6 +167,19 @@
       "path": "intuition/output-size-output-size",
       "first_solved_at": "2026-12-07T20:46:52.053Z",
       "last_pushed_at": "2026-12-07T20:46:52.053Z",
+      "language": "python",
+      "lines": 2
+    },
+    "intuition:far-looks-smaller": {
+      "kind": "intuition",
+      "id": "far-looks-smaller",
+      "title": "Far looks smaller",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/far-looks-smaller",
+      "path": "intuition/far-looks-smaller-far-looks-smaller",
+      "first_solved_at": "2026-12-07T21:01:19.317Z",
+      "last_pushed_at": "2026-12-07T21:01:19.317Z",
       "language": "python",
       "lines": 2
     }

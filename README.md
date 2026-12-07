@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**13** solved · 4 problems · 1 labs · 0 math · 8 intuition
+**14** solved · 4 problems · 1 labs · 0 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -28,6 +28,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Did it see the ear?](https://www.deep-ml.com/intuition/did-it-see-the-ear) | easy | 2026-12-07 | [solution](intuition/did-it-see-the-ear-did-it-see-the-ear) |
+| [Far looks smaller](https://www.deep-ml.com/intuition/far-looks-smaller) | easy | 2026-12-07 | [solution](intuition/far-looks-smaller-far-looks-smaller) |
 | [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-07 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [How far can it see?](https://www.deep-ml.com/intuition/how-far-can-it-see) | easy | 2026-12-07 | [solution](intuition/how-far-can-it-see-how-far-can-it-see) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-03 | [solution](intuition/never-100-sure-never-be-100-sure) |
