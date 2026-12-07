@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:23:10.409Z",
+  "generated_at": "2026-12-07T22:36:29.182Z",
   "items": {
     "problem:151": {
       "kind": "problem",
@@ -208,6 +208,19 @@
       "last_pushed_at": "2026-12-07T21:23:09.723Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:917": {
+      "kind": "problem",
+      "id": "917",
+      "title": "Implement a ResNet Basic Block",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/917",
+      "path": "problems/0917-implement-a-resnet-basic-block",
+      "first_solved_at": "2026-12-07T22:36:28.643Z",
+      "last_pushed_at": "2026-12-07T22:36:28.643Z",
+      "language": "python",
+      "lines": 46
     }
   }
 }
