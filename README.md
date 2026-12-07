@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**10** solved · 4 problems · 1 labs · 0 math · 5 intuition
+**11** solved · 4 problems · 1 labs · 0 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -27,6 +27,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Fix the colors](https://www.deep-ml.com/intuition/fix-the-colors) | easy | 2026-12-07 | [solution](intuition/fix-the-colors-fix-the-colors) |
 | [How far can it see?](https://www.deep-ml.com/intuition/how-far-can-it-see) | easy | 2026-12-07 | [solution](intuition/how-far-can-it-see-how-far-can-it-see) |
 | [Never be 100% sure](https://www.deep-ml.com/intuition/never-100-sure) | easy | 2026-12-03 | [solution](intuition/never-100-sure-never-be-100-sure) |
 | [Same rule everywhere](https://www.deep-ml.com/intuition/same-rule-everywhere) | easy | 2026-12-07 | [solution](intuition/same-rule-everywhere-same-rule-everywhere) |
