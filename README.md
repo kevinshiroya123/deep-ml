@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**14** solved · 4 problems · 1 labs · 0 math · 9 intuition
+**15** solved · 5 problems · 1 labs · 0 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -16,6 +16,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Gradient Accumulation Over Micro-Batches](https://www.deep-ml.com/problems/912) | medium | 2026-12-04 | [solution](problems/0912-gradient-accumulation-over-micro-batches) |
 | [Mixed-Precision Forward with `autocast`](https://www.deep-ml.com/problems/911) | medium | 2026-12-04 | [solution](problems/0911-mixed-precision-forward-with-autocast) |
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-03 | [solution](problems/0914-numerically-stable-cross-entropy) |
+| [Simple Convolutional 2D Layer](https://www.deep-ml.com/problems/41) | medium | 2026-12-07 | [solution](problems/0041-simple-convolutional-2d-layer) |
 
 ## Labs
 
